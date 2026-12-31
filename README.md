@@ -5,7 +5,7 @@ A NestJS application demonstrating core fundamentals: **Modules**, **Controllers
 ## Links
 
 - **GitHub Repository**: https://github.com/neel281998/nestjs-fundamentals
-- **Live Deploy URL (Vercel)**: https://nestjs-fundamentals.vercel.app
+- **Live Deploy URL (Vercel)**: https://nestjs-fundamentals-seven.vercel.app
 
 ## Project Structure
 
